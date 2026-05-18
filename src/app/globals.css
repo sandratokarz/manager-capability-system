@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* ===== TAILWIND v4 THEME TOKENS ===== */
+@theme {
+  --color-dark: #0a0a0b;
+  --color-dark-surface: #141416;
+  --color-dark-border: #2a2a2e;
+  --color-dark-text: #e8e8ea;
+  --color-dark-muted: #8a8a94;
+
+  --color-light: #f7f6f3;
+  --color-light-surface: #ffffff;
+  --color-light-border: #e4e2dd;
+  --color-light-text: #1a1a1c;
+  --color-light-muted: #7a7a7e;
+
+  --color-accent: #c4f54a;
+  --color-accent-dim: rgba(196, 245, 74, 0.12);
+  --color-coral: #e87461;
+  --color-teal: #5bc4b8;
+  --color-blue: #6b8cff;
+  --color-warm: #f0c55b;
+  --color-purple: #9b7aff;
+}
+
+/* ===== CSS CUSTOM PROPERTIES (for inline styles) ===== */
+:root {
+  --dark: #0a0a0b;
+  --dark-surface: #141416;
+  --dark-border: #2a2a2e;
+  --dark-text: #e8e8ea;
+  --dark-muted: #8a8a94;
+
+  --light: #f7f6f3;
+  --light-surface: #ffffff;
+  --light-border: #e4e2dd;
+  --light-text: #1a1a1c;
+  --light-muted: #7a7a7e;
+
+  --accent: #c4f54a;
+  --accent-dim: rgba(196, 245, 74, 0.12);
+  --coral: #e87461;
+  --teal: #5bc4b8;
+  --blue: #6b8cff;
+  --warm: #f0c55b;
+  --purple: #9b7aff;
+
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
