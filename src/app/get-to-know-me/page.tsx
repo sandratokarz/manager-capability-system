@@ -84,10 +84,8 @@ export default function GetToKnowMe() {
       <div className="max-w-[900px] mx-auto px-6 pb-20">
         <FadeIn>
           <div className="grid grid-cols-1 md:grid-cols-[200px_1fr] gap-12 items-start mb-16">
-            <div className="w-[200px] h-[200px] rounded-2xl flex items-center justify-center text-[64px] text-white relative overflow-hidden"
-                 style={{ fontFamily: "var(--font-serif)", background: "linear-gradient(135deg, var(--purple), var(--blue))" }}>
-              ST
-              <div className="absolute bottom-0 left-0 right-0 h-[40%]" style={{ background: "linear-gradient(to top, rgba(0,0,0,0.3), transparent)" }} />
+            <div className="w-[200px] h-[200px] rounded-2xl relative overflow-hidden">
+              <img src="/sandra.jpg" alt="Sandra Tokarz" className="w-full h-full object-cover" />
             </div>
             <div>
               <h2 className="text-[28px] font-normal mb-2" style={{ fontFamily: "var(--font-serif)" }}>Sandra Tokarz</h2>
