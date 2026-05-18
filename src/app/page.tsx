@@ -130,7 +130,7 @@ export default function Home() {
               <p className="text-sm font-light leading-relaxed max-w-[600px]" style={{ color: "var(--light-muted)" }}>
                 Someone on your team isn&apos;t meeting the bar and you haven&apos;t said it directly yet. This dispatch covers what to say, how to hold the room, and what most first time managers get wrong.
               </p>
-              <Link href="/dispatch"
+              <Link href="/dispatch/first-hard-feedback"
                     className="inline-flex items-center gap-1.5 mt-5 px-5 py-2.5 rounded-lg text-[13px] font-medium text-white transition-all duration-200 hover:translate-x-1"
                     style={{ background: "#1a1a1c" }}>
                 Open dispatch · 3 min read
